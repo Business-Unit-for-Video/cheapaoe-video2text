@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/CQzfAoKfbXQ.%(ext)s', 'https://www.youtube.com/watch?v=CQzfAoKfbXQ'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
   "queue_total": 1662,
-  "queue_index": 47,
-  "updated_at": 1795885930,
-  "updated_at_readable": "2026-11-28 17:12:10",
-  "current_video_id": "CQzfAoKfbXQ",
-  "current_title": "古裝劇騙了你！【古人買東西真的用銀子嗎？】一兩銀子=多少錢？碎銀怎麼找零？",
-  "current_url": "https://www.youtube.com/watch?v=CQzfAoKfbXQ",
+  "queue_index": 48,
+  "updated_at": 1795927794,
+  "updated_at_readable": "2026-11-29 04:49:54",
+  "current_video_id": "LULy6LnDD5k",
+  "current_title": "那一年 蘇聯差點對中國丟核彈 【中蘇為啥翻臉？】盟友變敵人 中蘇交惡30年",
+  "current_url": "https://www.youtube.com/watch?v=LULy6LnDD5k",
   "current_tab": "videos"
 }
