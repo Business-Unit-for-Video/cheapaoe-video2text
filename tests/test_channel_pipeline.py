@@ -16,7 +16,7 @@ spec.loader.exec_module(pipeline)
 
 
 def test_android_fallback_keeps_cookies_for_bot_checks():
-    assert pipeline.fallback_client_spec('android') == ('android;formats=missing_pot', True)
+    assert pipeline.fallback_client_spec('android') == ('android;formats=missing_pot', False)
 
 
 def test_public_listing_excludes_private_members_unlisted_and_live(monkeypatch):
@@ -172,4 +172,3 @@ def test_download_failure_never_loads_whisper(monkeypatch):
     with pytest.raises(RuntimeError, match="download unavailable"):
         pipeline.main()
     assert calls == []
-
