@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 20，待转写 1595，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 21，待转写 1594，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -76,7 +76,7 @@
 | [房價高、工時長、壓力大、住劏房、吃很油、看病難【香港為何世界最長壽？】](https://www.youtube.com/watch?v=k_tF87fHZVQ) | 未分类 | 13:24 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_k_tF87fHZVQ.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_k_tF87fHZVQ.txt) |
 | [貪婪房東殺死了東區？ 【東區沒落的真相】中山、信義、西門 為什麼能逆風翻盤？](https://www.youtube.com/watch?v=4BmBUwC7N1Q) | 未分类 | 12:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_4BmBUwC7N1Q.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_4BmBUwC7N1Q.txt) |
 | [被課本騙了！《歷史上真實的孔子》暴力、嘴砲、超難搞！ 生前沒人理、死後卻封神](https://www.youtube.com/watch?v=tdAhQ3d6uV4) | 未分类 | 10:09 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_tdAhQ3d6uV4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_tdAhQ3d6uV4.txt) |
-| [【蒙古無敵神話破滅】 五個打贏蒙古的國家 誰的含金量最高?](https://www.youtube.com/watch?v=Mqjbml16iOY) | 未分类 | 17:02 | 待转写 | — | — |
+| [【蒙古無敵神話破滅】 五個打贏蒙古的國家 誰的含金量最高?](https://www.youtube.com/watch?v=Mqjbml16iOY) | 未分类 | 17:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_Mqjbml16iOY.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_Mqjbml16iOY.txt) |
 | [反指標明星隊【巴逆逆、謝金河、谷月涵】為什麼他們是反指標? 科學解釋 為何他們老是賠錢](https://www.youtube.com/watch?v=p0Z8cvAYVjs) | 未分类 | 13:04 | 待转写 | — | — |
 | [【印度、巴基斯坦】為何兄弟變世仇？ 印巴衝突的根本起源  一場失控的殖民實驗](https://www.youtube.com/watch?v=nbHYS1TrMQY) | 未分类 | 12:56 | 待转写 | — | — |
 | [擋人財路？【加水就能跑的車】發明人全神秘消失 1公升水 跑500公里 是能源革命還是騙局?](https://www.youtube.com/watch?v=UHD0aNAPAr0) | 未分类 | 11:19 | 待转写 | — | — |
