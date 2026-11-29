@@ -1,0 +1,6 @@
+video_id: _ScHcFZjT2c
+title: 臭到靠北卻超多人愛【人類為何要吃壞掉的東西？】臭豆腐、鯡魚罐頭、納豆、活蛆乳酪の歷史
+url: https://www.youtube.com/watch?v=_ScHcFZjT2c
+tab: videos
+time: 2026-11-29 09:54:54
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/_ScHcFZjT2c.%(ext)s', 'https://www.youtube.com/watch?v=_ScHcFZjT2c'])

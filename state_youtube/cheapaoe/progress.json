@@ -1,15 +1,15 @@
 {
-  "status": "done_one",
-  "note": "one video processed, more pending",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/_ScHcFZjT2c.%(ext)s', 'https://www.youtube.com/watch?v=_ScHcFZjT2c'])",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
   "queue_total": 1662,
-  "queue_index": 63,
-  "updated_at": 1795946018,
-  "updated_at_readable": "2026-11-29 09:53:38",
-  "current_video_id": "6u0GtqV-gkk",
-  "current_title": "美國一堆白癡 為何還是世界老大？ 【美國強大的秘密】蠢到爆 卻能統治世界？",
-  "current_url": "https://www.youtube.com/watch?v=6u0GtqV-gkk",
+  "queue_index": 64,
+  "updated_at": 1795946094,
+  "updated_at_readable": "2026-11-29 09:54:54",
+  "current_video_id": "_ScHcFZjT2c",
+  "current_title": "臭到靠北卻超多人愛【人類為何要吃壞掉的東西？】臭豆腐、鯡魚罐頭、納豆、活蛆乳酪の歷史",
+  "current_url": "https://www.youtube.com/watch?v=_ScHcFZjT2c",
   "current_tab": "videos"
 }
