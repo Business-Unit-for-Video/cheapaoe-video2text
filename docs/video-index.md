@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1662 条：已转写 15，待转写 1600，失败待处理 47，文件不完整 0。
+共 1662 条：已转写 16，待转写 1599，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -70,7 +70,7 @@
 | [同樣被殖民 日本對台灣更差 ！【為何台灣親日、韓國仇日？】背後的根本原因](https://www.youtube.com/watch?v=wPU6qBAPC3w) | 未分类 | 20:40 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_wPU6qBAPC3w.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_wPU6qBAPC3w.txt) |
 | [被電視劇騙了 【真實的《西遊記》有多恐怖？】 唐僧機歪、八戒色慾、沙僧吃人、悟空嗜血](https://www.youtube.com/watch?v=amTtV2SHqnA) | 未分类 | 18:19 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_amTtV2SHqnA.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_amTtV2SHqnA.txt) |
 | [一根香蕉賣600萬【現代藝術是藝術，還是騙局？】憑什麼這麼貴 【現代藝術的歷史】](https://www.youtube.com/watch?v=JJ-vtmBMTn4) | 未分类 | 17:08 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_JJ-vtmBMTn4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_JJ-vtmBMTn4.txt) |
-| [美國一堆白癡 為何還是世界老大？ 【美國強大的秘密】蠢到爆 卻能統治世界？](https://www.youtube.com/watch?v=6u0GtqV-gkk) | 未分类 | 13:37 | 待转写 | — | — |
+| [美國一堆白癡 為何還是世界老大？ 【美國強大的秘密】蠢到爆 卻能統治世界？](https://www.youtube.com/watch?v=6u0GtqV-gkk) | 未分类 | 13:37 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_6u0GtqV-gkk.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_6u0GtqV-gkk.txt) |
 | [臭到靠北卻超多人愛【人類為何要吃壞掉的東西？】臭豆腐、鯡魚罐頭、納豆、活蛆乳酪の歷史](https://www.youtube.com/watch?v=_ScHcFZjT2c) | 未分类 | 13:50 | 待转写 | — | — |
 | [房價高、工時長、壓力大、住劏房、吃很油、看病難【香港為何世界最長壽？】](https://www.youtube.com/watch?v=k_tF87fHZVQ) | 未分类 | 13:24 | 待转写 | — | — |
 | [貪婪房東殺死了東區？ 【東區沒落的真相】中山、信義、西門 為什麼能逆風翻盤？](https://www.youtube.com/watch?v=4BmBUwC7N1Q) | 未分类 | 12:59 | 待转写 | — | — |
