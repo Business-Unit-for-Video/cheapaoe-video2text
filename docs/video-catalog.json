@@ -3,10 +3,10 @@
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "repository": "Business-Unit-for-Video/cheapaoe-video2text",
   "destination": "cheapaoe",
-  "generated_at": "2026-11-29 09:19:49",
+  "generated_at": "2026-11-29 09:28:54",
   "counts": {
-    "completed": 13,
-    "pending": 1602,
+    "completed": 14,
+    "pending": 1601,
     "failed": 47,
     "partial": 0
   },
@@ -861,9 +861,9 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
-      "plain_url": null,
-      "timestamps_url": null
+      "transcript_status": "completed",
+      "plain_url": "https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_amTtV2SHqnA.txt",
+      "timestamps_url": "https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_amTtV2SHqnA.txt"
     },
     {
       "id": "JJ-vtmBMTn4",
