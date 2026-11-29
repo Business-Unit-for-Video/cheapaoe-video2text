@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 22，待转写 1593，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 23，待转写 1592，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -78,7 +78,7 @@
 | [被課本騙了！《歷史上真實的孔子》暴力、嘴砲、超難搞！ 生前沒人理、死後卻封神](https://www.youtube.com/watch?v=tdAhQ3d6uV4) | 未分类 | 10:09 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_tdAhQ3d6uV4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_tdAhQ3d6uV4.txt) |
 | [【蒙古無敵神話破滅】 五個打贏蒙古的國家 誰的含金量最高?](https://www.youtube.com/watch?v=Mqjbml16iOY) | 未分类 | 17:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_Mqjbml16iOY.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_Mqjbml16iOY.txt) |
 | [反指標明星隊【巴逆逆、謝金河、谷月涵】為什麼他們是反指標? 科學解釋 為何他們老是賠錢](https://www.youtube.com/watch?v=p0Z8cvAYVjs) | 未分类 | 13:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_p0Z8cvAYVjs.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_p0Z8cvAYVjs.txt) |
-| [【印度、巴基斯坦】為何兄弟變世仇？ 印巴衝突的根本起源  一場失控的殖民實驗](https://www.youtube.com/watch?v=nbHYS1TrMQY) | 未分类 | 12:56 | 待转写 | — | — |
+| [【印度、巴基斯坦】為何兄弟變世仇？ 印巴衝突的根本起源  一場失控的殖民實驗](https://www.youtube.com/watch?v=nbHYS1TrMQY) | 未分类 | 12:56 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_nbHYS1TrMQY.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_nbHYS1TrMQY.txt) |
 | [擋人財路？【加水就能跑的車】發明人全神秘消失 1公升水 跑500公里 是能源革命還是騙局?](https://www.youtube.com/watch?v=UHD0aNAPAr0) | 未分类 | 11:19 | 待转写 | — | — |
 | [關稅核彈! 川普到底在想什麼? 深度解析：他是天才還是智障【川普重稅懶人包】](https://www.youtube.com/watch?v=vOk7gxXN3fw) | 未分类 | 18:35 | 待转写 | — | — |
 | [【科學解析算命術】國師、龍婆、印度神童的預言..為何都超準？算命是怎麼騙到你的? 全是心理學把戲](https://www.youtube.com/watch?v=33XBNBrWtik) | 未分类 | 14:20 | 待转写 | — | — |
