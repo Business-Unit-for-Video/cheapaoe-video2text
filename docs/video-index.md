@@ -2,12 +2,13 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1662 条：已转写 16，待转写 1598，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 17，待转写 1598，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
 | 视频 | 播放列表分类 | 时长 | 状态 | 纯文本 | 时间戳文本 |
 |---|---|---:|---|---|---|
+| [民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】](https://www.youtube.com/watch?v=WewIpaqfYyE) | 未分类 | 21:49 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_WewIpaqfYyE.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_WewIpaqfYyE.txt) |
 | [台中 vs 高雄 三十年爭霸戰  誰才是【台灣第二大城】？](https://www.youtube.com/watch?v=anS3Yd1lqiw) | 未分类 | 25:32 | 失败待处理 | — | — |
 | [歷史上真實的琴酒【蔣介石身邊到底有多少臥底？】國軍當年被滲透的有多慘？](https://www.youtube.com/watch?v=vw_xXhJSjQI) | 未分类 | 21:35 | 失败待处理 | — | — |
 | [平心而論【松山機場該不該搬】藍綠都有共識、吵了 30 年了 為何搬不動？](https://www.youtube.com/watch?v=bxXbJqgr0ws) | 未分类 | 24:42 | 失败待处理 | — | — |
