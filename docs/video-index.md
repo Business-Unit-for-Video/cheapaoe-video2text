@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1662 条：已转写 6，待转写 1609，失败待处理 47，文件不完整 0。
+共 1662 条：已转写 7，待转写 1608，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -61,7 +61,7 @@
 | [「中國要崩」講了30年 【為什麼中國還沒崩？】中國崩潰論的歷史](https://www.youtube.com/watch?v=SFq4SZpXDpg) | 未分类 | 17:26 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_SFq4SZpXDpg.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_SFq4SZpXDpg.txt) |
 | [中國這麼極權 怎麼還這麼強？【獨裁、不自由、迫害人權、審查封鎖】](https://www.youtube.com/watch?v=EOO4Tk231pc) | 未分类 | 12:53 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_EOO4Tk231pc.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_EOO4Tk231pc.txt) |
 | [美國是「世界警察」還「流氓」？ 盤點美國幹過的好事與壞事 是拯救世界還製造混亂？](https://www.youtube.com/watch?v=UEfE02i8rDM) | 未分类 | 14:38 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_UEfE02i8rDM.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_UEfE02i8rDM.txt) |
-| [輝達總部卡關，到底誰在卡輝達？【新壽、北市府、中央】誰該負責？](https://www.youtube.com/watch?v=Yfdjt3wmxLE) | 未分类 | 14:06 | 待转写 | — | — |
+| [輝達總部卡關，到底誰在卡輝達？【新壽、北市府、中央】誰該負責？](https://www.youtube.com/watch?v=Yfdjt3wmxLE) | 未分类 | 14:06 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_Yfdjt3wmxLE.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_Yfdjt3wmxLE.txt) |
 | [【觀眾問答】中國的【民主集中制】是場騙局？ 習近平是吉祥物？還是皇帝？](https://www.youtube.com/watch?v=Shs9sC5GT-U) | 未分类 | 19:30 | 待转写 | — | — |
 | [世紀帝國解說【二戰各國的貢獻】 美國農經濟、蘇聯垃圾兵、法國斷線、中國躺平？ 聯合國五常：誰是MVP、誰是混子？](https://www.youtube.com/watch?v=ooDeu0Js8U4) | 未分类 | 14:54 | 待转写 | — | — |
 | [民主卻一黨獨大 有選舉卻選不贏【新加坡是真民主 or 真獨裁？】](https://www.youtube.com/watch?v=bx0Vspt88hs) | 未分类 | 15:58 | 待转写 | — | — |
