@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 27，待转写 1588，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 28，待转写 1587，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -83,7 +83,7 @@
 | [關稅核彈! 川普到底在想什麼? 深度解析：他是天才還是智障【川普重稅懶人包】](https://www.youtube.com/watch?v=vOk7gxXN3fw) | 未分类 | 18:35 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_vOk7gxXN3fw.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_vOk7gxXN3fw.txt) |
 | [【科學解析算命術】國師、龍婆、印度神童的預言..為何都超準？算命是怎麼騙到你的? 全是心理學把戲](https://www.youtube.com/watch?v=33XBNBrWtik) | 未分类 | 14:20 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_33XBNBrWtik.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_33XBNBrWtik.txt) |
 | [沒郵差、沒地址 【古人怎麼精準送信?】當然不是飛鴿傳書](https://www.youtube.com/watch?v=LHsLVYK5e2c) | 未分类 | 12:49 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_LHsLVYK5e2c.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_LHsLVYK5e2c.txt) |
-| [比紂王還冤 【秦始皇真的是暴君嗎?】 焚書坑儒竟然是假的 是誰在抹黑秦始皇?](https://www.youtube.com/watch?v=57p9ExL4JOI) | 未分类 | 17:39 | 待转写 | — | — |
+| [比紂王還冤 【秦始皇真的是暴君嗎?】 焚書坑儒竟然是假的 是誰在抹黑秦始皇?](https://www.youtube.com/watch?v=57p9ExL4JOI) | 未分类 | 17:39 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_57p9ExL4JOI.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_57p9ExL4JOI.txt) |
 | [足球沙漠到世界強權 日本足球為啥越來越強? 曾踢不贏台灣、香港到痛擊德國、西班牙【日本足球的歷史】](https://www.youtube.com/watch?v=IpaYjBnbzv8) | 未分类 | 13:24 | 待转写 | — | — |
 | [當兵12年沒被發現？ 花木蘭是如何藏住祕密的？隱藏在《木蘭詩》的秘密](https://www.youtube.com/watch?v=SMvdD8-J5HA) | 未分类 | 11:43 | 待转写 | — | — |
 | [如果《世紀帝國》有「家寧王國」? 股份獨佔、合約鬼才、商標蟑螂...恐怖的商業帝國](https://www.youtube.com/watch?v=JEiVHG01z8Y) | 未分类 | 10:37 | 待转写 | — | — |
