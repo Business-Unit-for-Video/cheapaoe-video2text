@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 25，待转写 1590，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 26，待转写 1589，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -81,7 +81,7 @@
 | [【印度、巴基斯坦】為何兄弟變世仇？ 印巴衝突的根本起源  一場失控的殖民實驗](https://www.youtube.com/watch?v=nbHYS1TrMQY) | 未分类 | 12:56 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_nbHYS1TrMQY.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_nbHYS1TrMQY.txt) |
 | [擋人財路？【加水就能跑的車】發明人全神秘消失 1公升水 跑500公里 是能源革命還是騙局?](https://www.youtube.com/watch?v=UHD0aNAPAr0) | 未分类 | 11:19 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_UHD0aNAPAr0.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_UHD0aNAPAr0.txt) |
 | [關稅核彈! 川普到底在想什麼? 深度解析：他是天才還是智障【川普重稅懶人包】](https://www.youtube.com/watch?v=vOk7gxXN3fw) | 未分类 | 18:35 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_vOk7gxXN3fw.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_vOk7gxXN3fw.txt) |
-| [【科學解析算命術】國師、龍婆、印度神童的預言..為何都超準？算命是怎麼騙到你的? 全是心理學把戲](https://www.youtube.com/watch?v=33XBNBrWtik) | 未分类 | 14:20 | 待转写 | — | — |
+| [【科學解析算命術】國師、龍婆、印度神童的預言..為何都超準？算命是怎麼騙到你的? 全是心理學把戲](https://www.youtube.com/watch?v=33XBNBrWtik) | 未分类 | 14:20 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_33XBNBrWtik.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_33XBNBrWtik.txt) |
 | [沒郵差、沒地址 【古人怎麼精準送信?】當然不是飛鴿傳書](https://www.youtube.com/watch?v=LHsLVYK5e2c) | 未分类 | 12:49 | 待转写 | — | — |
 | [比紂王還冤 【秦始皇真的是暴君嗎?】 焚書坑儒竟然是假的 是誰在抹黑秦始皇?](https://www.youtube.com/watch?v=57p9ExL4JOI) | 未分类 | 17:39 | 待转写 | — | — |
 | [足球沙漠到世界強權 日本足球為啥越來越強? 曾踢不贏台灣、香港到痛擊德國、西班牙【日本足球的歷史】](https://www.youtube.com/watch?v=IpaYjBnbzv8) | 未分类 | 13:24 | 待转写 | — | — |
