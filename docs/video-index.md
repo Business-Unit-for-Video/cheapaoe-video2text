@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1662 条：已转写 11，待转写 1604，失败待处理 47，文件不完整 0。
+共 1662 条：已转写 12，待转写 1603，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -66,7 +66,7 @@
 | [世紀帝國解說【二戰各國的貢獻】 美國農經濟、蘇聯垃圾兵、法國斷線、中國躺平？ 聯合國五常：誰是MVP、誰是混子？](https://www.youtube.com/watch?v=ooDeu0Js8U4) | 未分类 | 14:54 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_ooDeu0Js8U4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_ooDeu0Js8U4.txt) |
 | [民主卻一黨獨大 有選舉卻選不贏【新加坡是真民主 or 真獨裁？】](https://www.youtube.com/watch?v=bx0Vspt88hs) | 未分类 | 15:58 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_bx0Vspt88hs.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_bx0Vspt88hs.txt) |
 | [信心爆棚到全軍覆沒 【大罷免為何 32：0 慘敗？】](https://www.youtube.com/watch?v=hbTsNpCg5N4) | 未分类 | 17:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_hbTsNpCg5N4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_hbTsNpCg5N4.txt) |
-| [4%人口 卻關了世界25%的犯人【為何美國這麼愛關人？】比獨裁國家還狠](https://www.youtube.com/watch?v=DrBKQWE8WtM) | 未分类 | 12:59 | 待转写 | — | — |
+| [4%人口 卻關了世界25%的犯人【為何美國這麼愛關人？】比獨裁國家還狠](https://www.youtube.com/watch?v=DrBKQWE8WtM) | 未分类 | 12:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_DrBKQWE8WtM.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_DrBKQWE8WtM.txt) |
 | [同樣被殖民 日本對台灣更差 ！【為何台灣親日、韓國仇日？】背後的根本原因](https://www.youtube.com/watch?v=wPU6qBAPC3w) | 未分类 | 20:40 | 待转写 | — | — |
 | [被電視劇騙了 【真實的《西遊記》有多恐怖？】 唐僧機歪、八戒色慾、沙僧吃人、悟空嗜血](https://www.youtube.com/watch?v=amTtV2SHqnA) | 未分类 | 18:19 | 待转写 | — | — |
 | [一根香蕉賣600萬【現代藝術是藝術，還是騙局？】憑什麼這麼貴 【現代藝術的歷史】](https://www.youtube.com/watch?v=JJ-vtmBMTn4) | 未分类 | 17:08 | 待转写 | — | — |
