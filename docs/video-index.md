@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1662 条：已转写 2，待转写 1613，失败待处理 47，文件不完整 0。
+共 1662 条：已转写 3，待转写 1612，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -57,7 +57,7 @@
 | [古裝劇騙了你！【古人買東西真的用銀子嗎？】一兩銀子=多少錢？碎銀怎麼找零？](https://www.youtube.com/watch?v=CQzfAoKfbXQ) | 未分类 | 15:54 | 失败待处理 | — | — |
 | [那一年 蘇聯差點對中國丟核彈 【中蘇為啥翻臉？】盟友變敵人 中蘇交惡30年](https://www.youtube.com/watch?v=LULy6LnDD5k) | 未分类 | 13:33 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_LULy6LnDD5k.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_LULy6LnDD5k.txt) |
 | [被誤會一千年的奸臣【秦檜真的是民族罪人？】岳飛為什麼必須死？](https://www.youtube.com/watch?v=S4Fidk1sfR4) | 未分类 | 15:24 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_S4Fidk1sfR4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_S4Fidk1sfR4.txt) |
-| [二戰光速投降、五常之恥【法國是怎麼混進聯合國五常的？】](https://www.youtube.com/watch?v=vI3yLqmaozY) | 未分类 | 14:16 | 待转写 | — | — |
+| [二戰光速投降、五常之恥【法國是怎麼混進聯合國五常的？】](https://www.youtube.com/watch?v=vI3yLqmaozY) | 未分类 | 14:16 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_vI3yLqmaozY.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_vI3yLqmaozY.txt) |
 | [「中國要崩」講了30年 【為什麼中國還沒崩？】中國崩潰論的歷史](https://www.youtube.com/watch?v=SFq4SZpXDpg) | 未分类 | 17:26 | 待转写 | — | — |
 | [中國這麼極權 怎麼還這麼強？【獨裁、不自由、迫害人權、審查封鎖】](https://www.youtube.com/watch?v=EOO4Tk231pc) | 未分类 | 12:53 | 待转写 | — | — |
 | [美國是「世界警察」還「流氓」？ 盤點美國幹過的好事與壞事 是拯救世界還製造混亂？](https://www.youtube.com/watch?v=UEfE02i8rDM) | 未分类 | 14:38 | 待转写 | — | — |
