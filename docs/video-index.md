@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 45，待转写 1570，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 46，待转写 1569，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -101,7 +101,7 @@
 | [一次搞懂 【韓國戒嚴的來龍去脈】反貪救世主到民心盡失 尹錫悅為何跌落神壇?](https://www.youtube.com/watch?v=CAhKr2SQw3U) | 未分类 | 14:21 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_CAhKr2SQw3U.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_CAhKr2SQw3U.txt) |
 | [距離超近卻沒發現? 【為啥澳洲、西伯利亞不是中國的?】 卻被英國、俄國搶先?](https://www.youtube.com/watch?v=hMpq0xuzJDg) | 未分类 | 13:26 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_hMpq0xuzJDg.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_hMpq0xuzJDg.txt) |
 | ["棒球很弱"到"世界冠軍" 【 台灣棒球是怎麼變強的?】 為什麼台灣不怕韓國了?](https://www.youtube.com/watch?v=4AKsdU2P5Uo) | 未分类 | 16:58 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_4AKsdU2P5Uo.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_4AKsdU2P5Uo.txt) |
-| [美國為何不搞總統直選? 【選舉人制】有可能廢除嗎? 一次看懂 奇葩制度的歷史淵源](https://www.youtube.com/watch?v=iQEjJNnumPo) | 未分类 | 15:37 | 待转写 | — | — |
+| [美國為何不搞總統直選? 【選舉人制】有可能廢除嗎? 一次看懂 奇葩制度的歷史淵源](https://www.youtube.com/watch?v=iQEjJNnumPo) | 未分类 | 15:37 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_iQEjJNnumPo.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_iQEjJNnumPo.txt) |
 | [人類有可能長生不老嗎? 科學持續進步下 還要多少年 【盤點最新長生不老研究】](https://www.youtube.com/watch?v=naDtBL14HdQ) | 未分类 | 14:21 | 待转写 | — | — |
 | [三度面臨倒閉到全球第一 NVIDIA是如何滿血復活的? 【輝達是何時和AI扯上關係的】](https://www.youtube.com/watch?v=0QNWm4bYUwc) | 未分类 | 14:52 | 待转写 | — | — |
 | [【美國大選】川普、賀錦麗 誰當選對台灣比較好?  共和黨、民主黨有什麼不同?](https://www.youtube.com/watch?v=YG0QU3_KCi0) | 未分类 | 14:06 | 待转写 | — | — |
