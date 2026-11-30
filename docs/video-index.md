@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 38，待转写 1577，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 39，待转写 1576，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -94,7 +94,7 @@
 | [冷到李多慧崩潰 台灣冬天比日韓下雪還冷? 【科學分析】台灣冬天為何比歐美冷?](https://www.youtube.com/watch?v=kXe0RjKxGms) | 未分类 | 11:11 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_kXe0RjKxGms.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_kXe0RjKxGms.txt) |
 | [40天投降 二戰法國為何會被德國秒殺? 【世紀帝國解說】](https://www.youtube.com/watch?v=307ikHmlMeU) | 未分类 | 14:13 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_307ikHmlMeU.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_307ikHmlMeU.txt) |
 | [【最難地獄開局】國民黨的傀儡到支解國民黨 李登輝是怎麼當上總統的?](https://www.youtube.com/watch?v=qpti455h-28) | 未分类 | 19:17 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_qpti455h-28.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_qpti455h-28.txt) |
-| [全球最猖獗 【為何台灣禁不了黃牛】 歐美日韓卻能壓制? 政府、官方為何要放任、默許?](https://www.youtube.com/watch?v=o-s1q5EY058) | 未分类 | 12:36 | 待转写 | — | — |
+| [全球最猖獗 【為何台灣禁不了黃牛】 歐美日韓卻能壓制? 政府、官方為何要放任、默許?](https://www.youtube.com/watch?v=o-s1q5EY058) | 未分类 | 12:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_o-s1q5EY058.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_o-s1q5EY058.txt) |
 | [從噁心怪物變迷人紳士【吸血鬼真實的起源】 科學解釋 吸血鬼為何變帥了? 【吸血鬼的歷史】](https://www.youtube.com/watch?v=-Ph79n0Zd4k) | 未分类 | 11:23 | 待转写 | — | — |
 | [棒球強國 【美國、日本、多明尼加】為何這麼強? 大聯盟球員是怎麼養出來的?](https://www.youtube.com/watch?v=MI6FwUey8aA) | 未分类 | 13:06 | 待转写 | — | — |
 | [為什麼台灣青少棒超強 長大就變弱? 世界排名為何被職棒拖累?](https://www.youtube.com/watch?v=ezW8I0yuRcg) | 未分类 | 20:10 | 待转写 | — | — |
