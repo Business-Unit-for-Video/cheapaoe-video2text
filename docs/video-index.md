@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 41，待转写 1574，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 42，待转写 1573，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -97,7 +97,7 @@
 | [全球最猖獗 【為何台灣禁不了黃牛】 歐美日韓卻能壓制? 政府、官方為何要放任、默許?](https://www.youtube.com/watch?v=o-s1q5EY058) | 未分类 | 12:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_o-s1q5EY058.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_o-s1q5EY058.txt) |
 | [從噁心怪物變迷人紳士【吸血鬼真實的起源】 科學解釋 吸血鬼為何變帥了? 【吸血鬼的歷史】](https://www.youtube.com/watch?v=-Ph79n0Zd4k) | 未分类 | 11:23 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_-Ph79n0Zd4k.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_-Ph79n0Zd4k.txt) |
 | [棒球強國 【美國、日本、多明尼加】為何這麼強? 大聯盟球員是怎麼養出來的?](https://www.youtube.com/watch?v=MI6FwUey8aA) | 未分类 | 13:06 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_MI6FwUey8aA.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_MI6FwUey8aA.txt) |
-| [為什麼台灣青少棒超強 長大就變弱? 世界排名為何被職棒拖累?](https://www.youtube.com/watch?v=ezW8I0yuRcg) | 未分类 | 20:10 | 待转写 | — | — |
+| [為什麼台灣青少棒超強 長大就變弱? 世界排名為何被職棒拖累?](https://www.youtube.com/watch?v=ezW8I0yuRcg) | 未分类 | 20:10 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_ezW8I0yuRcg.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_ezW8I0yuRcg.txt) |
 | [一次搞懂 【韓國戒嚴的來龍去脈】反貪救世主到民心盡失 尹錫悅為何跌落神壇?](https://www.youtube.com/watch?v=CAhKr2SQw3U) | 未分类 | 14:21 | 待转写 | — | — |
 | [距離超近卻沒發現? 【為啥澳洲、西伯利亞不是中國的?】 卻被英國、俄國搶先?](https://www.youtube.com/watch?v=hMpq0xuzJDg) | 未分类 | 13:26 | 待转写 | — | — |
 | ["棒球很弱"到"世界冠軍" 【 台灣棒球是怎麼變強的?】 為什麼台灣不怕韓國了?](https://www.youtube.com/watch?v=4AKsdU2P5Uo) | 未分类 | 16:58 | 待转写 | — | — |
