@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 49，待转写 1566，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 50，待转写 1565，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -105,7 +105,7 @@
 | [人類有可能長生不老嗎? 科學持續進步下 還要多少年 【盤點最新長生不老研究】](https://www.youtube.com/watch?v=naDtBL14HdQ) | 未分类 | 14:21 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_naDtBL14HdQ.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_naDtBL14HdQ.txt) |
 | [三度面臨倒閉到全球第一 NVIDIA是如何滿血復活的? 【輝達是何時和AI扯上關係的】](https://www.youtube.com/watch?v=0QNWm4bYUwc) | 未分类 | 14:52 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_0QNWm4bYUwc.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_0QNWm4bYUwc.txt) |
 | [【美國大選】川普、賀錦麗 誰當選對台灣比較好?  共和黨、民主黨有什麼不同?](https://www.youtube.com/watch?v=YG0QU3_KCi0) | 未分类 | 14:06 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_YG0QU3_KCi0.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_YG0QU3_KCi0.txt) |
-| [【世界排名第四】  二戰法國投降後 法國海軍跑去哪了?](https://www.youtube.com/watch?v=AbwM9QT-cY4) | 未分类 | 10:40 | 待转写 | — | — |
+| [【世界排名第四】  二戰法國投降後 法國海軍跑去哪了?](https://www.youtube.com/watch?v=AbwM9QT-cY4) | 未分类 | 10:40 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_AbwM9QT-cY4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_AbwM9QT-cY4.txt) |
 | [中國有黑悟空 台灣有小黃遊! 為何台灣小黃遊這麼強? 【成人遊戲的歷史】](https://www.youtube.com/watch?v=xREmf3lY3q4) | 未分类 | 14:21 | 待转写 | — | — |
 | [平心而論【為何台灣男生都穿得很醜】台男穿搭 遠輸日韓的真正原因](https://www.youtube.com/watch?v=RXlVUbUsTvk) | 未分类 | 16:59 | 待转写 | — | — |
 | [文組都能理解 【常溫超導體是什麼】實現後有什麼超級改變?  直接顛覆各種科技](https://www.youtube.com/watch?v=_qA4nnU7ybo) | 未分类 | 12:04 | 待转写 | — | — |
