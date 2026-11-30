@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 57，待转写 1558，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 57，待转写 1557，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -113,7 +113,7 @@
 | [168人滅了印加帝國 一個連打贏8萬人 西班牙人怎麼做到的? 【世紀帝國解說】](https://www.youtube.com/watch?v=FLy4MquEisc) | 未分类 | 16:16 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_FLy4MquEisc.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_FLy4MquEisc.txt) |
 | [零元購 治安差 物價高 不方便 為何一堆人想去美國 【美國到底好在哪?】](https://www.youtube.com/watch?v=_iVElkPlrhI) | 未分类 | 15:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe__iVElkPlrhI.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe__iVElkPlrhI.txt) |
 | [30年無解 【墾丁陽傘】水有多深? 墾丁國旅崩盤的真正原因](https://www.youtube.com/watch?v=6JF7lLJ1WbA) | 未分类 | 15:49 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_6JF7lLJ1WbA.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_6JF7lLJ1WbA.txt) |
-| [屈原為何會得重度憂鬱症? 現代醫學能阻止屈原投江嗎 【課本沒寫的隱情】](https://www.youtube.com/watch?v=chT86ASLn0U) | 未分类 | 12:03 | 待转写 | — | — |
+| [屈原為何會得重度憂鬱症? 現代醫學能阻止屈原投江嗎 【課本沒寫的隱情】](https://www.youtube.com/watch?v=chT86ASLn0U) | 未分类 | 12:03 | 失败待处理 | — | — |
 | [【地府的組織構架】如果陰間是現代警政系統 東嶽大帝、閻羅王、地藏王、黑白無常..相當於那些職位?  閻羅王只是小主管...](https://www.youtube.com/watch?v=eklWd0G1-uo) | 未分类 | 8:58 | 待转写 | — | — |
 | [黑人稱霸運動界 為何不會游泳? 最科學的解釋](https://www.youtube.com/watch?v=8PR-EDyILow) | 未分类 | 15:18 | 待转写 | — | — |
 | [登入就送S級火槍兵! 大航海時代的台灣 如果是一個Online game 會有多好玩?](https://www.youtube.com/watch?v=dkjNByCYoFg) | 未分类 | 18:16 | 待转写 | — | — |

@@ -1,0 +1,6 @@
+video_id: chT86ASLn0U
+title: 屈原為何會得重度憂鬱症? 現代醫學能阻止屈原投江嗎 【課本沒寫的隱情】
+url: https://www.youtube.com/watch?v=chT86ASLn0U
+tab: videos
+time: 2026-11-30 12:31:53
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/chT86ASLn0U.%(ext)s', 'https://www.youtube.com/watch?v=chT86ASLn0U'])
