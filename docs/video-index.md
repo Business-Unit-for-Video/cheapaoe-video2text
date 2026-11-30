@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 31，待转写 1584，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 32，待转写 1583，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -87,7 +87,7 @@
 | [足球沙漠到世界強權 日本足球為啥越來越強? 曾踢不贏台灣、香港到痛擊德國、西班牙【日本足球的歷史】](https://www.youtube.com/watch?v=IpaYjBnbzv8) | 未分类 | 13:24 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_IpaYjBnbzv8.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_IpaYjBnbzv8.txt) |
 | [當兵12年沒被發現？ 花木蘭是如何藏住祕密的？隱藏在《木蘭詩》的秘密](https://www.youtube.com/watch?v=SMvdD8-J5HA) | 未分类 | 11:43 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_SMvdD8-J5HA.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_SMvdD8-J5HA.txt) |
 | [如果《世紀帝國》有「家寧王國」? 股份獨佔、合約鬼才、商標蟑螂...恐怖的商業帝國](https://www.youtube.com/watch?v=JEiVHG01z8Y) | 未分类 | 10:37 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_JEiVHG01z8Y.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_JEiVHG01z8Y.txt) |
-| [台灣政府為何「痛恨機車」？「禁行機車」、「兩段式左轉」到底是誰搞出來的？](https://www.youtube.com/watch?v=-Zz8eLLDz-o) | 未分类 | 17:02 | 待转写 | — | — |
+| [台灣政府為何「痛恨機車」？「禁行機車」、「兩段式左轉」到底是誰搞出來的？](https://www.youtube.com/watch?v=-Zz8eLLDz-o) | 未分类 | 17:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_-Zz8eLLDz-o.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_-Zz8eLLDz-o.txt) |
 | [60萬人橫掃歐亞大陸【蒙古帝國是怎麼崛起的】從小部落變成史上最大帝國](https://www.youtube.com/watch?v=DcpFGO1Qvso) | 未分类 | 15:17 | 待转写 | — | — |
 | [梵谷、達文西、畢卡索…大師都是抄出來的？那些名畫是在致敬前人?  【名畫背後的秘密】](https://www.youtube.com/watch?v=k1jvaEvBIl8) | 未分类 | 14:14 | 待转写 | — | — |
 | [長期領先、大幅落後到超車【台韓經濟60年爭霸戰】台灣是怎麼逆轉的? 現在誰的經濟更強?](https://www.youtube.com/watch?v=r69VJ6VGQQQ) | 未分类 | 17:28 | 待转写 | — | — |
