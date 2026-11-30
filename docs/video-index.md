@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 34，待转写 1581，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 35，待转写 1580，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -90,7 +90,7 @@
 | [台灣政府為何「痛恨機車」？「禁行機車」、「兩段式左轉」到底是誰搞出來的？](https://www.youtube.com/watch?v=-Zz8eLLDz-o) | 未分类 | 17:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_-Zz8eLLDz-o.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_-Zz8eLLDz-o.txt) |
 | [60萬人橫掃歐亞大陸【蒙古帝國是怎麼崛起的】從小部落變成史上最大帝國](https://www.youtube.com/watch?v=DcpFGO1Qvso) | 未分类 | 15:17 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_DcpFGO1Qvso.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_DcpFGO1Qvso.txt) |
 | [梵谷、達文西、畢卡索…大師都是抄出來的？那些名畫是在致敬前人?  【名畫背後的秘密】](https://www.youtube.com/watch?v=k1jvaEvBIl8) | 未分类 | 14:14 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_k1jvaEvBIl8.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_k1jvaEvBIl8.txt) |
-| [長期領先、大幅落後到超車【台韓經濟60年爭霸戰】台灣是怎麼逆轉的? 現在誰的經濟更強?](https://www.youtube.com/watch?v=r69VJ6VGQQQ) | 未分类 | 17:28 | 待转写 | — | — |
+| [長期領先、大幅落後到超車【台韓經濟60年爭霸戰】台灣是怎麼逆轉的? 現在誰的經濟更強?](https://www.youtube.com/watch?v=r69VJ6VGQQQ) | 未分类 | 17:28 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_r69VJ6VGQQQ.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_r69VJ6VGQQQ.txt) |
 | [冷到李多慧崩潰 台灣冬天比日韓下雪還冷? 【科學分析】台灣冬天為何比歐美冷?](https://www.youtube.com/watch?v=kXe0RjKxGms) | 未分类 | 11:11 | 待转写 | — | — |
 | [40天投降 二戰法國為何會被德國秒殺? 【世紀帝國解說】](https://www.youtube.com/watch?v=307ikHmlMeU) | 未分类 | 14:13 | 待转写 | — | — |
 | [【最難地獄開局】國民黨的傀儡到支解國民黨 李登輝是怎麼當上總統的?](https://www.youtube.com/watch?v=qpti455h-28) | 未分类 | 19:17 | 待转写 | — | — |
