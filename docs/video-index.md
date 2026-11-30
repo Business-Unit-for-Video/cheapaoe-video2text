@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 53，待转写 1562，失败待处理 48，文件不完整 0。
+共 1663 条：已转写 54，待转写 1561，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -109,7 +109,7 @@
 | [中國有黑悟空 台灣有小黃遊! 為何台灣小黃遊這麼強? 【成人遊戲的歷史】](https://www.youtube.com/watch?v=xREmf3lY3q4) | 未分类 | 14:21 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_xREmf3lY3q4.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_xREmf3lY3q4.txt) |
 | [平心而論【為何台灣男生都穿得很醜】台男穿搭 遠輸日韓的真正原因](https://www.youtube.com/watch?v=RXlVUbUsTvk) | 未分类 | 16:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_RXlVUbUsTvk.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_RXlVUbUsTvk.txt) |
 | [文組都能理解 【常溫超導體是什麼】實現後有什麼超級改變?  直接顛覆各種科技](https://www.youtube.com/watch?v=_qA4nnU7ybo) | 未分类 | 12:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe__qA4nnU7ybo.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe__qA4nnU7ybo.txt) |
-| [職業拳王打不贏業餘!? 泰森連奧運都進不了 為何拳王都不打奧運?](https://www.youtube.com/watch?v=c5QiF-RIAuo) | 未分类 | 13:56 | 待转写 | — | — |
+| [職業拳王打不贏業餘!? 泰森連奧運都進不了 為何拳王都不打奧運?](https://www.youtube.com/watch?v=c5QiF-RIAuo) | 未分类 | 13:56 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_c5QiF-RIAuo.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_c5QiF-RIAuo.txt) |
 | [168人滅了印加帝國 一個連打贏8萬人 西班牙人怎麼做到的? 【世紀帝國解說】](https://www.youtube.com/watch?v=FLy4MquEisc) | 未分类 | 16:16 | 待转写 | — | — |
 | [零元購 治安差 物價高 不方便 為何一堆人想去美國 【美國到底好在哪?】](https://www.youtube.com/watch?v=_iVElkPlrhI) | 未分类 | 15:59 | 待转写 | — | — |
 | [30年無解 【墾丁陽傘】水有多深? 墾丁國旅崩盤的真正原因](https://www.youtube.com/watch?v=6JF7lLJ1WbA) | 未分类 | 15:49 | 待转写 | — | — |
