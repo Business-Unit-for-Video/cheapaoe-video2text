@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/chT86ASLn0U.%(ext)s', 'https://www.youtube.com/watch?v=chT86ASLn0U'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
   "queue_total": 1663,
-  "queue_index": 106,
-  "updated_at": 1796041913,
-  "updated_at_readable": "2026-11-30 12:31:53",
-  "current_video_id": "chT86ASLn0U",
-  "current_title": "屈原為何會得重度憂鬱症? 現代醫學能阻止屈原投江嗎 【課本沒寫的隱情】",
-  "current_url": "https://www.youtube.com/watch?v=chT86ASLn0U",
+  "queue_index": 107,
+  "updated_at": 1796109658,
+  "updated_at_readable": "2026-12-01 07:20:58",
+  "current_video_id": "eklWd0G1-uo",
+  "current_title": "【地府的組織構架】如果陰間是現代警政系統 東嶽大帝、閻羅王、地藏王、黑白無常..相當於那些職位?  閻羅王只是小主管...",
+  "current_url": "https://www.youtube.com/watch?v=eklWd0G1-uo",
   "current_tab": "videos"
 }
