@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 58，待转写 1556，失败待处理 49，文件不完整 0。
+共 1663 条：已转写 59，待转写 1555，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -115,7 +115,7 @@
 | [30年無解 【墾丁陽傘】水有多深? 墾丁國旅崩盤的真正原因](https://www.youtube.com/watch?v=6JF7lLJ1WbA) | 未分类 | 15:49 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_6JF7lLJ1WbA.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_6JF7lLJ1WbA.txt) |
 | [屈原為何會得重度憂鬱症? 現代醫學能阻止屈原投江嗎 【課本沒寫的隱情】](https://www.youtube.com/watch?v=chT86ASLn0U) | 未分类 | 12:03 | 失败待处理 | — | — |
 | [【地府的組織構架】如果陰間是現代警政系統 東嶽大帝、閻羅王、地藏王、黑白無常..相當於那些職位?  閻羅王只是小主管...](https://www.youtube.com/watch?v=eklWd0G1-uo) | 未分类 | 8:58 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_eklWd0G1-uo.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_eklWd0G1-uo.txt) |
-| [黑人稱霸運動界 為何不會游泳? 最科學的解釋](https://www.youtube.com/watch?v=8PR-EDyILow) | 未分类 | 15:18 | 待转写 | — | — |
+| [黑人稱霸運動界 為何不會游泳? 最科學的解釋](https://www.youtube.com/watch?v=8PR-EDyILow) | 未分类 | 15:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_8PR-EDyILow.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_8PR-EDyILow.txt) |
 | [登入就送S級火槍兵! 大航海時代的台灣 如果是一個Online game 會有多好玩?](https://www.youtube.com/watch?v=dkjNByCYoFg) | 未分类 | 18:16 | 待转写 | — | — |
 | [古代皇帝和現代普通人 誰生活比較爽? 【食衣住行育樂 全面分析】](https://www.youtube.com/watch?v=oxFqdmRb0Ec) | 未分类 | 17:48 | 待转写 | — | — |
 | [古人早婚又沒小黃片 如何獲取性知識? 【古代性教育史】](https://www.youtube.com/watch?v=HP79yEJu-fg) | 未分类 | 11:30 | 待转写 | — | — |
