@@ -1,0 +1,6 @@
+video_id: oxFqdmRb0Ec
+title: 古代皇帝和現代普通人 誰生活比較爽? 【食衣住行育樂 全面分析】
+url: https://www.youtube.com/watch?v=oxFqdmRb0Ec
+tab: videos
+time: 2026-12-02 06:09:19
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/oxFqdmRb0Ec.%(ext)s', 'https://www.youtube.com/watch?v=oxFqdmRb0Ec'])
