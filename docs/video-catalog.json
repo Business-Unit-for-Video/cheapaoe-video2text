@@ -3,14 +3,28 @@
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "repository": "Business-Unit-for-Video/cheapaoe-video2text",
   "destination": "cheapaoe",
-  "generated_at": "2026-12-02 06:09:11",
+  "generated_at": "2026-12-13 07:05:39",
   "counts": {
     "completed": 59,
     "pending": 1553,
-    "failed": 51,
+    "failed": 52,
     "partial": 0
   },
   "items": [
+    {
+      "id": "usDlrPbr0Ew",
+      "title": "巔峰3億用戶 【滿手好牌的 MSN 為什麼消失了？】 微軟到底幹了什麼蠢事？",
+      "url": "https://www.youtube.com/watch?v=usDlrPbr0Ew",
+      "duration": 1103,
+      "tab": "videos",
+      "playlist_id": null,
+      "playlist_title": null,
+      "playlist_index": null,
+      "availability": null,
+      "transcript_status": "failed",
+      "plain_url": null,
+      "timestamps_url": null
+    },
     {
       "id": "WewIpaqfYyE",
       "title": "民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】",

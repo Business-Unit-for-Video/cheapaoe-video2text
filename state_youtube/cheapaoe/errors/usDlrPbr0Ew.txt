@@ -1,0 +1,6 @@
+video_id: usDlrPbr0Ew
+title: 巔峰3億用戶 【滿手好牌的 MSN 為什麼消失了？】 微軟到底幹了什麼蠢事？
+url: https://www.youtube.com/watch?v=usDlrPbr0Ew
+tab: videos
+time: 2026-12-13 07:05:46
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/usDlrPbr0Ew.%(ext)s', 'https://www.youtube.com/watch?v=usDlrPbr0Ew'])

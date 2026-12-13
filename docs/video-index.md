@@ -2,12 +2,13 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1663 条：已转写 59，待转写 1553，失败待处理 51，文件不完整 0。
+共 1664 条：已转写 59，待转写 1553，失败待处理 52，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
 | 视频 | 播放列表分类 | 时长 | 状态 | 纯文本 | 时间戳文本 |
 |---|---|---:|---|---|---|
+| [巔峰3億用戶 【滿手好牌的 MSN 為什麼消失了？】 微軟到底幹了什麼蠢事？](https://www.youtube.com/watch?v=usDlrPbr0Ew) | 未分类 | 18:23 | 失败待处理 | — | — |
 | [民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】](https://www.youtube.com/watch?v=WewIpaqfYyE) | 未分类 | 21:49 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_WewIpaqfYyE.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_WewIpaqfYyE.txt) |
 | [台中 vs 高雄 三十年爭霸戰  誰才是【台灣第二大城】？](https://www.youtube.com/watch?v=anS3Yd1lqiw) | 未分类 | 25:32 | 失败待处理 | — | — |
 | [歷史上真實的琴酒【蔣介石身邊到底有多少臥底？】國軍當年被滲透的有多慘？](https://www.youtube.com/watch?v=vw_xXhJSjQI) | 未分类 | 21:35 | 失败待处理 | — | — |

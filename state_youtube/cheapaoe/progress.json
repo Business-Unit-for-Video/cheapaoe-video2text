@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/oxFqdmRb0Ec.%(ext)s', 'https://www.youtube.com/watch?v=oxFqdmRb0Ec'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/usDlrPbr0Ew.%(ext)s', 'https://www.youtube.com/watch?v=usDlrPbr0Ew'])",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
-  "queue_total": 1663,
-  "queue_index": 110,
-  "updated_at": 1796191759,
-  "updated_at_readable": "2026-12-02 06:09:19",
-  "current_video_id": "oxFqdmRb0Ec",
-  "current_title": "古代皇帝和現代普通人 誰生活比較爽? 【食衣住行育樂 全面分析】",
-  "current_url": "https://www.youtube.com/watch?v=oxFqdmRb0Ec",
+  "queue_total": 1664,
+  "queue_index": 1,
+  "updated_at": 1797145546,
+  "updated_at_readable": "2026-12-13 07:05:46",
+  "current_video_id": "usDlrPbr0Ew",
+  "current_title": "巔峰3億用戶 【滿手好牌的 MSN 為什麼消失了？】 微軟到底幹了什麼蠢事？",
+  "current_url": "https://www.youtube.com/watch?v=usDlrPbr0Ew",
   "current_tab": "videos"
 }
