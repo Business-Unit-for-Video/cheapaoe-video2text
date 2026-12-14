@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@cheapaoe)。
 
-共 1664 条：已转写 59，待转写 1553，失败待处理 52，文件不完整 0。
+共 1664 条：已转写 59，待转写 1552，失败待处理 53，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -119,7 +119,7 @@
 | [黑人稱霸運動界 為何不會游泳? 最科學的解釋](https://www.youtube.com/watch?v=8PR-EDyILow) | 未分类 | 15:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/plain/cheapaoe_8PR-EDyILow.txt) | [打开](https://github.com/Business-Unit-for-Video/cheapaoe-video2text/blob/main/youtube_channels/cheapaoe/with_timestamps/cheapaoe_8PR-EDyILow.txt) |
 | [登入就送S級火槍兵! 大航海時代的台灣 如果是一個Online game 會有多好玩?](https://www.youtube.com/watch?v=dkjNByCYoFg) | 未分类 | 18:16 | 失败待处理 | — | — |
 | [古代皇帝和現代普通人 誰生活比較爽? 【食衣住行育樂 全面分析】](https://www.youtube.com/watch?v=oxFqdmRb0Ec) | 未分类 | 17:48 | 失败待处理 | — | — |
-| [古人早婚又沒小黃片 如何獲取性知識? 【古代性教育史】](https://www.youtube.com/watch?v=HP79yEJu-fg) | 未分类 | 11:30 | 待转写 | — | — |
+| [古人早婚又沒小黃片 如何獲取性知識? 【古代性教育史】](https://www.youtube.com/watch?v=HP79yEJu-fg) | 未分类 | 11:30 | 失败待处理 | — | — |
 | [皇帝有後宮佳麗三千 為何還要去嫖妓? 同治皇帝真的死於梅毒?](https://www.youtube.com/watch?v=M6c8u9RAM-w) | 未分类 | 21:23 | 待转写 | — | — |
 | [英國、德國、法國、義呆利曾是同一個國家!? 歐洲是怎麼誕生的? 【15分鐘了解四大強國歷史】](https://www.youtube.com/watch?v=whKw6NEzN8o) | 未分类 | 14:42 | 待转写 | — | — |
 | [我們都是非洲人? 人類真的起源於非洲嗎? 科學證明【人類遷徙史】](https://www.youtube.com/watch?v=tjJhrVvL35I) | 未分类 | 10:37 | 待转写 | — | — |

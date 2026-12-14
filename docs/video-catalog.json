@@ -3,11 +3,11 @@
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "repository": "Business-Unit-for-Video/cheapaoe-video2text",
   "destination": "cheapaoe",
-  "generated_at": "2026-12-13 07:05:39",
+  "generated_at": "2026-12-14 01:23:08",
   "counts": {
     "completed": 59,
-    "pending": 1553,
-    "failed": 52,
+    "pending": 1552,
+    "failed": 53,
     "partial": 0
   },
   "items": [
@@ -1575,7 +1575,7 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
+      "transcript_status": "failed",
       "plain_url": null,
       "timestamps_url": null
     },
