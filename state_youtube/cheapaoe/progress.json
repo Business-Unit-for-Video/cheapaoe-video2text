@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/HP79yEJu-fg.%(ext)s', 'https://www.youtube.com/watch?v=HP79yEJu-fg'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/M6c8u9RAM-w.%(ext)s', 'https://www.youtube.com/watch?v=M6c8u9RAM-w'])",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
   "queue_total": 1664,
-  "queue_index": 112,
-  "updated_at": 1797211395,
-  "updated_at_readable": "2026-12-14 01:23:15",
-  "current_video_id": "HP79yEJu-fg",
-  "current_title": "古人早婚又沒小黃片 如何獲取性知識? 【古代性教育史】",
-  "current_url": "https://www.youtube.com/watch?v=HP79yEJu-fg",
+  "queue_index": 113,
+  "updated_at": 1797265465,
+  "updated_at_readable": "2026-12-14 16:24:25",
+  "current_video_id": "M6c8u9RAM-w",
+  "current_title": "皇帝有後宮佳麗三千 為何還要去嫖妓? 同治皇帝真的死於梅毒?",
+  "current_url": "https://www.youtube.com/watch?v=M6c8u9RAM-w",
   "current_tab": "videos"
 }

@@ -1,0 +1,6 @@
+video_id: M6c8u9RAM-w
+title: 皇帝有後宮佳麗三千 為何還要去嫖妓? 同治皇帝真的死於梅毒?
+url: https://www.youtube.com/watch?v=M6c8u9RAM-w
+tab: videos
+time: 2026-12-14 16:24:25
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/M6c8u9RAM-w.%(ext)s', 'https://www.youtube.com/watch?v=M6c8u9RAM-w'])
