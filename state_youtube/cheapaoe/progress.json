@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/M6c8u9RAM-w.%(ext)s', 'https://www.youtube.com/watch?v=M6c8u9RAM-w'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/whKw6NEzN8o.%(ext)s', 'https://www.youtube.com/watch?v=whKw6NEzN8o'])",
   "destination": "cheapaoe",
   "channel_url": "https://www.youtube.com/@cheapaoe",
   "include_members": false,
   "queue_total": 1664,
-  "queue_index": 113,
-  "updated_at": 1797265465,
-  "updated_at_readable": "2026-12-14 16:24:25",
-  "current_video_id": "M6c8u9RAM-w",
-  "current_title": "皇帝有後宮佳麗三千 為何還要去嫖妓? 同治皇帝真的死於梅毒?",
-  "current_url": "https://www.youtube.com/watch?v=M6c8u9RAM-w",
+  "queue_index": 114,
+  "updated_at": 1797341472,
+  "updated_at_readable": "2026-12-15 13:31:12",
+  "current_video_id": "whKw6NEzN8o",
+  "current_title": "英國、德國、法國、義呆利曾是同一個國家!? 歐洲是怎麼誕生的? 【15分鐘了解四大強國歷史】",
+  "current_url": "https://www.youtube.com/watch?v=whKw6NEzN8o",
   "current_tab": "videos"
 }

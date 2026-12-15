@@ -1,0 +1,6 @@
+video_id: whKw6NEzN8o
+title: 英國、德國、法國、義呆利曾是同一個國家!? 歐洲是怎麼誕生的? 【15分鐘了解四大強國歷史】
+url: https://www.youtube.com/watch?v=whKw6NEzN8o
+tab: videos
+time: 2026-12-15 13:31:12
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/cheapaoe/whKw6NEzN8o.%(ext)s', 'https://www.youtube.com/watch?v=whKw6NEzN8o'])
